@@ -18,7 +18,7 @@ export default function HeroSection() {
   }
 
   return (
-    <section id="inicio" className="relative h-screen flex items-center overflow-hidden">
+    <section id="inicio" className="relative h-screen flex items-center overflow-hidden pt-24 md:pt-28">
       <div className="absolute inset-0 bg-grid-pattern opacity-10"></div>
       <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/50 to-black/80 z-10"></div>
       <div className="absolute inset-0 bg-[url('https://static.photos/legal/1200x630/1')] bg-cover bg-center opacity-20"></div>
