@@ -105,7 +105,7 @@ export default function Navbar() {
 
         @media (max-width: 640px) {
           .navbar-logo {
-            height: 55px;
+            height: 48px;
           }
         }
 
